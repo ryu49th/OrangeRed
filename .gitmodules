@@ -1,0 +1,6 @@
+[submodule "se-project-fe-68-2-orangered"]
+	path = se-project-fe-68-2-orangered
+	url = https://github.com/2110503-CEDT68/se-project-fe-68-2-orangered.git
+[submodule "se-project-be-68-2-orangered"]
+	path = se-project-be-68-2-orangered
+	url = https://github.com/2110503-CEDT68/se-project-be-68-2-orangered.git
